@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>황현정 (HyunJung Hwang)</title>
+
+    <style>
+        .heart-list {
+            list-style-type: "♥  ";
+        }
+
+        .heart-list li::marker {
+            color: hotpink;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 메뉴링크 만들기 -->
+    <h1>황현정 (HyunJung Hwang)</h1>
+    <p>프론트엔드에서 백엔드로 <mark>영역을 넓히는</mark> 개발자</p>
+
+    <nav>
+        <p>
+            <a href="#about">기본정보 </a>|
+            <a href="#intro">소개 </a>|
+            <a href="#interest">관심사 </a>|
+            <a href="#hobby">취미 </a>|
+            <a href="#contact">연락처 </a>|
+            <a href="#vist">한마디 </a>|
+        </p>
+    </nav>
+
+    <hr>
+    <main>
+        <section id="about">
+            <h2>기본정보</h2>
+            <p> <img src=" ./images/mine.png" alt="내 사진" width="300" /></p>
+            <p><b>이름</b> 황현정</p>
+            <p><b>생일</b> 1996년 1월 21일</p>
+            <p><b>MBTI</b> ISTP</p>
+            <p><b>지역</b> 인천광역시 영종구</p>
+            <p><b>목표</b> AX 엔지니어 솔루션으로 취업하기</p>
+        </section>
+
+        <hr>
+
+        <section id="intro">
+            <h2>자기소개</h2>
+
+            <p>
+                안녕하세요!!! <br>
+                kant 에서 AX Full Stack Engineer 과정을 배우고 있는 황현정 입니다.<br>
+                저는 "하고 싶은 일이 생기면 일단 도전해보자!" 라는 마음으로 살고 있습니다<br>
+                그렇게 저는 제 한번 밖에 없는 인생에 소중하고 값진 경험을 갖게 되었습니다.<br>
+                <br>
+                프론트엔드 수업 열심히 들어서 제가 해온 일과 앞으로 할 일을 작성해 멋진 포트폴리오를 만들고 싶어요!
+                <br>
+                <br>
+                <b>* 인생의 좌우명 *</b><br>
+                <br>
+                "하고 싶은 일이 생기면, 일단 부딪혀보자"<br>
+                <br>
+                "잠은 죽어서 자자 "
+            </p>
+        </section>
+
+        <hr>
+
+
+        <section id="interest">
+            <h2>관심사</h2>
+
+            <ul class="heart-list">
+                <li>홈베이킹 & 요리하기</li>
+                <li>SUNO로 음악 만들기</li>
+                <li>Python으로 앱 만들기</li>
+            </ul>
+            <hr>
+        </section>
+
+        <section id="hobby">
+            <h2>취미</h2>
+
+            <h4>요리하기</h4>
+            <p>집에서 지인들을 초대해서 요리를 자주 만들어서 다같이 시간을 보냅니다.<br>
+                <br>
+                <b>** BEST 인기메뉴 **</b><br>
+            <ol>
+                1. 반반 파전김치전<br>
+                2. 아롱사태 수육<br>
+                3. 소갈비찜<br><br>
+            </ol>
+            *한식LOVER입니다*<br>
+            </p>
+
+            <p>
+            <h4>운동하기</h4>
+            헬스와 필라테스를 좋아합니다.<br>
+            올 여름에는 생존수영도 배우기 시작했습니다.
+            </p>
+        </section>
+        <hr>
+
+        <section id="contact">
+            <h2>연락처</h2>
+            <address><a href="" hhh960121#gmail.com">이메일: hhh960121@gmial.com</a></address><br>
+            <address><a href="" https://github.com/ellllybean-lab">Git=Hub: https://github.com/ellllybean-lab</a>
+            </address>
+
+        </section>
+        <hr>
+
+
+
+        <form action="#" method="get">
+            <section id="visit">
+                <h2>한마디<h2>
+
+                        <p>
+                            <label for="userNameId">닉네임</label>
+                            <input type="text" id="userNameId" name="userName" placeholder="예: 나는귀염둥이" required>
+                        </p>
+
+                        <p>
+                            <label for="face">내 첫인상은?:</label>
+                            <select id="face" name="face">
+                                <option value="예쁘다">예쁘다</option>
+                                <option value="못생김" selected>못생김</option>
+                            </select>
+
+                        <p>
+                            <label for="intro">응원 메세지</label>
+                            <textarea id="intro" name="intro" rows="5" cols="30" placeholder="우리모두 화이팅!"></textarea>
+                        </p>
+
+                        <p>
+                            <label for="tech">같이 공부하고 싶어요</label>
+                            <input type="checkbox" id="tech" name="tech" value="같이 공부하고 싶어요">
+                        </p>
+
+                        <p>
+                            <button type="submit">남기기</button>
+                        </p>
+                        <p>
+                            <button type="submit">지우기</button>
+                        </p>
+        </form>
+        <hr>
+        </section>
+    </main>
+</body>
+
+</html>
